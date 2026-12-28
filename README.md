@@ -2,6 +2,9 @@
 
 Open-source mechanical CAD envelopes (**ISO-10303-21 AP214 solid `.STEP`**) and **KiCad v7/v8 PCB courtyard footprints (`.kicad_mod`)** for **79 standard rectangular lithium polymer (LiPo) pouch cell sizes** cross-referenced against **3,231 zero-tooling-fee production dies** manufactured by **Shenzhen Blumoti Energy Co., Ltd.** ([https://www.blumoti-sz.com](https://www.blumoti-sz.com)).
 
+> **Official Interactive HTML Engineering Index & 79-Model Spec Directory:** [https://lian-hcy.github.io/blumoti-rectangular-lipo-kicad-3d-library/](https://lian-hcy.github.io/blumoti-rectangular-lipo-kicad-3d-library/)
+
+
 ## Engineering DFM Clearance Rules Built Into This Library
 
 1. **Mainstream Automated Flat-Winding + Custom High-Density Z-Stacking**: Over 90% of mainstream `300 mAh - 10,000 mAh+` commercial handheld, scanner, POS, and external medical battery packs run on high-yield automated flat-winding lines, complemented by custom Z-stacking for locked-cavity upgrades and `12 Ah - 80 Ah` (`418.8 Wh/kg`) semi-solid UAV cells.
